@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/plant-nursery-project/static/css/main.c53e156e.css",
+    "main.js": "/plant-nursery-project/static/js/main.1068f46e.js",
+    "static/js/453.a4cc209d.chunk.js": "/plant-nursery-project/static/js/453.a4cc209d.chunk.js",
+    "static/media/bg.jpg": "/plant-nursery-project/static/media/bg.1f0a7cac48f14e07ca41.jpg",
+    "index.html": "/plant-nursery-project/index.html",
+    "main.c53e156e.css.map": "/plant-nursery-project/static/css/main.c53e156e.css.map",
+    "main.1068f46e.js.map": "/plant-nursery-project/static/js/main.1068f46e.js.map",
+    "453.a4cc209d.chunk.js.map": "/plant-nursery-project/static/js/453.a4cc209d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c53e156e.css",
+    "static/js/main.1068f46e.js"
+  ]
+}
